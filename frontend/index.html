@@ -2,6 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      if (window.location.hostname === "fair-fare-phi.vercel.app" || window.location.hostname === "localhost") {
+        window.location.replace(
+          "https://fairfare-beta.vercel.app" +
+            window.location.pathname +
+            window.location.search +
+            window.location.hash
+        );
+      }
+    </script>
 
     <!-- Google Fonts: Space Grotesk (premium SaaS wordmark font) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
